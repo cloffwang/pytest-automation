@@ -1,0 +1,25 @@
+[project]
+name = "py-playwright"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "allure-pytest>=2.16.0",
+    "playwright>=1.61.0",
+    "pytest>=9.1.1",
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.21",
+]
+
+[tool.pytest.ini_options]
+addopts = "--alluredir=allure-results"
+markers = [
+    "in_dev: marks test that are still in dev, not stable yet",
+]
+
