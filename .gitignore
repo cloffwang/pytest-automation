@@ -14,3 +14,9 @@ allure-results/
 
 #pytest
 .pytest_cache/
+
+#misc
+design/
+
+#mobile app binaries
+mobile/apps/

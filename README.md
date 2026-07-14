@@ -1,6 +1,10 @@
-# py-playwright
+# py-playwright-appium
 
-API test suite using `pytest` and `requests`, with Allure for reporting.
+Test automation portfolio using `pytest` with Allure for reporting, covering three surfaces:
+
+- **`api/`** — API tests using `requests` (NASA NEO API)
+- **`ui/`** — browser UI tests using Playwright
+- **`mobile/`** — mobile UI tests using Appium (see [mobile/README.md](mobile/README.md) for setup)
 
 ## Setup
 

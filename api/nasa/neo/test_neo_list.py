@@ -3,7 +3,7 @@ import pytest
 import allure
 import json
 
-@pytest.mark.in_dev
+#@pytest.mark.in_dev
 @pytest.mark.parametrize("start_date, end_date", [
     ("2026-06-01", "2026-06-07")
 ])
@@ -44,6 +44,3 @@ def test_list_neo(api_base_url, nasa_api_key, neo_api_path, start_date, end_date
             name="response body",
             attachment_type=allure.attachment_type.JSON
         )
-        
-
-    
